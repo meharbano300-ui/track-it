@@ -1,7 +1,9 @@
 import axios from 'axios'
 
 // Relative URL: works from any device that opened the app (no hard-coded IP / localhost).
-const http = axios.create({ baseURL: '/api' })
+const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '')
+const http = axios.create({ baseURL: API_BASE ? `${API_BASE}/api` : '/api' })
+
 
 const errMsg = (e) => e.response?.data?.error || (e.request ? 'Cannot reach the server' : e.message)
 const wrap = (p) => p.then((r) => r.data).catch((e) => { throw new Error(errMsg(e)) })
