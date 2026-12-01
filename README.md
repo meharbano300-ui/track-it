@@ -10,7 +10,7 @@ A warehouse asset-tracking web app. Operators register assets (ID, category, pho
 
 | Area | What it does |
 |---|---|
-| **Overview** | Live totals, category donut, 14-day activity chart, status breakdown, live feed |
+| **Overview** | Live totals, category donut, 14-days activity chart, status breakdown, live feed |
 | **All Assets** | Table or photo grid, search by Asset ID, filters (category, status, source), sorting, CSV export |
 | **Photo Gallery** | Browse photographs grouped by category |
 | **Add Asset** | Form with Asset ID, category, photograph, status, location, notes |
