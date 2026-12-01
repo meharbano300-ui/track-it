@@ -1,6 +1,6 @@
 # Track IT · Asset Management System
 
-A warehouse asset-tracking web app. Operators register assets (ID, category, photograph), every device on the network can search and view them, and scanners / ERP systems can send records automatically through the same API.
+A warehouse asset-tracking web application. Operators register assets (ID, category, photograph), every device on the network can search and view them, and scanners / ERP systems can send records automatically through the same API.
 
 **Stack:** React 19 + Vite · Node.js + Express 4 · MongoDB + Mongoose · Multer (uploads) · Server-Sent Events (live updates)
 
