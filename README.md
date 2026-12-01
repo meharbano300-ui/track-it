@@ -10,8 +10,13 @@ A warehouse asset-tracking web application. Operators register assets (ID, categ
 
 | Area | What it does |
 |---|---|
+
+| **Overview** | Live totals, category donut, 14-day activity chart, status breakdown, live feed |
+| **All Assets** | Table or photo grid, search by Asset ID, filters (category, status and source), sorting, CSV export |
+
 | **Overview** | Live totals, category donut, 14-days activity chart, status breakdown, live feed |
 | **All Assets** | Table or photo grid, search by Asset ID, filters (category, status, source), sorting, CSV export |
+
 | **Photo Gallery** | Browse photographs grouped by category |
 | **Add Asset** | Form with Asset ID, category, photograph, status, location, notes |
 | **Asset detail** | Photo, QR code, print label (80×40 mm), edit and delete |
@@ -122,3 +127,5 @@ Layers are separated (routes → controllers → models), so a new feature only 
 | ![](screenshots/2-top-bar-record-book.png) | ![](screenshots/3-search-by-asset-id.png) |
 | ![](screenshots/4-photo-grid-desktop.png) | ![](screenshots/5-record-detail-desktop.png) |
 | ![](screenshots/6-add-form-desktop.png) | ![](screenshots/8-automation.png) |
+
+- Updated documentation
