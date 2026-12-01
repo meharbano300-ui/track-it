@@ -10,8 +10,13 @@ A warehouse asset-tracking web application. Operators register assets (ID, categ
 
 | Area | What it does |
 |---|---|
+
 | **Overview** | Live totals, category donut, 14-day activity chart, status breakdown, live feed |
 | **All Assets** | Table or photo grid, search by Asset ID, filters (category, status and source), sorting, CSV export |
+
+| **Overview** | Live totals, category donut, 14-days activity chart, status breakdown, live feed |
+| **All Assets** | Table or photo grid, search by Asset ID, filters (category, status, source), sorting, CSV export |
+
 | **Photo Gallery** | Browse photographs grouped by category |
 | **Add Asset** | Form with Asset ID, category, photograph, status, location, notes |
 | **Asset detail** | Photo, QR code, print label (80×40 mm), edit and delete |
