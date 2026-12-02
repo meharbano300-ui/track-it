@@ -129,3 +129,21 @@ Layers are separated (routes → controllers → models), so a new feature only 
 | ![](screenshots/6-add-form-desktop.png) | ![](screenshots/8-automation.png) |
 
 - Updated documentation
+
+---
+
+## 🤝 Contribution Guidelines
+
+Contributions are welcome!
+
+If you want to improve this project:
+
+1. Create a new branch for your changes.
+2. Make meaningful improvements to the code or documentation.
+3. Test your changes before submitting.
+4. Open a Pull Request for review.
+5. Provide a clear description of your changes.
+
+Thank you for contributing to Track-It!
+
+
