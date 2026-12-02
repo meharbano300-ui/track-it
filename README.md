@@ -146,4 +146,18 @@ If you want to improve this project:
 
 Thank you for contributing to Track-It!
 
+---
+
+## 🐛 Reporting Issues
+
+If you encounter a bug or unexpected behavior:
+
+1. Check whether the issue has already been reported.
+2. Provide a clear description of the problem.
+3. Include steps to reproduce the issue.
+4. Share relevant screenshots or error messages.
+5. Describe the expected behavior.
+
+Your feedback helps improve Track-It!
+
 
