@@ -2,7 +2,7 @@
 
 A warehouse asset-tracking web application. Operators register assets (ID, category, Photograph, History), every device on the network can search and view them, and scanners / ERP systems can send records automatically through the same API.
 
-**Stack:** React 19 + Vite · Node.js + Express 4 · MongoDB + Mongoose · Multer (uploads) · Server-Sent Events (live updates)
+**Stack:** React 19 + Vite · Node.js + Express 4 · MongoDB + Mongoose · Multer (uploads) · Server-Side Events (live updates)
 
 ![dashboard](screenshots/1-dashboard-desktop.png)
 
@@ -159,5 +159,4 @@ If you encounter a bug or unexpected behavior:
 5. Describe the expected behavior.
 
 Your feedback helps improve Track-It!
-
 
